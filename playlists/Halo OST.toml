@@ -1,0 +1,39 @@
+[[track]]
+path = "https://www.youtube.com/watch?v=UPzEz18vISQ"
+title = "Halo Combat Evolved Full Soundtrack by Martin O'Donnell & Michael Salvatori"
+artist = "Grifball25"
+year = 2001
+genre = "Soundtrack"
+duration_secs = 3994
+
+[[track]]
+path = "https://www.youtube.com/watch?v=UwSbft3ZKMg"
+title = "Halo 2 Full Soundtrack by Martin O'Donnell & Michael Salvatori"
+artist = "Grifball25"
+year = 2004
+genre = "Soundtrack"
+duration_secs = 8370
+
+[[track]]
+path = "https://www.youtube.com/watch?v=g-15Xp5JgQg"
+title = "Halo 3 (2007) - Full Official Soundtrack"
+artist = "Games Full OST"
+year = 2007
+genre = "Soundtrack"
+duration_secs = 7460
+
+[[track]]
+path = "https://www.youtube.com/watch?v=DV08MBjtDrk"
+title = "Halo 3 ODST Original SoundTrack"
+artist = "SoundTracks"
+year = 2009
+genre = "Soundtrack"
+duration_secs = 6899
+
+[[track]]
+path = "https://www.youtube.com/watch?v=53_CUSmf8fQ"
+title = "Full Game Soundtrack: Halo Reach"
+artist = "Flynn"
+year = 2010
+genre = "Soundtrack"
+duration_secs = 6464
